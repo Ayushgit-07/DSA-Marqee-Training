@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Praveer Singh
+# 👋 Hi, I'm Ayush Singh
 
 ## 🚀 About Me
 - 🎓 B.Tech CSE Student
